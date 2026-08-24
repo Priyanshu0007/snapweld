@@ -1,0 +1,30 @@
+{
+  "name": "create-snapweld",
+  "version": "1.0.0",
+  "description": "Scaffolding CLI to initialize SnapWeld React single-file projects",
+  "type": "module",
+  "bin": {
+    "create-snapweld": "./bin/index.js",
+    "snapweld": "./bin/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates"
+  ],
+  "keywords": [
+    "snapweld",
+    "react",
+    "single-file",
+    "vite",
+    "router",
+    "cli",
+    "scaffold"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "kolorist": "^1.8.0",
+    "prompts": "^2.4.2"
+  }
+}
