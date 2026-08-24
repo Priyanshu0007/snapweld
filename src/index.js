@@ -165,6 +165,9 @@ export async function run() {
         fs.mkdirSync(dest, { recursive: true });
       }
       for (const file of fs.readdirSync(src)) {
+        if (file === 'node_modules' || file === 'dist' || file === '.vite' || file === '.DS_Store') {
+          continue;
+        }
         const srcFile = path.resolve(src, file);
         const destFile = path.resolve(dest, file === '_gitignore' ? '.gitignore' : file);
         copy(srcFile, destFile);

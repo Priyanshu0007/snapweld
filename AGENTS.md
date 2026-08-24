@@ -47,17 +47,25 @@ create-snapweld/
 
 ## 🛠️ CLI Development & Commands
 
-### CLI Tool Commands:
+### CLI Tool & Template Development Commands:
 ```bash
-# Install CLI dependencies:
+# Install root CLI dependencies:
 npm install
 
-# Test running the CLI locally:
-node bin/index.js my-test-app --template minimal --skip-install
+# Install dependencies in all templates:
+npm run install:templates
 
-# Test interactive mode:
-node bin/index.js
+# Develop template directly with hot module reload:
+npm run dev:showcase
+npm run dev:minimal
 
+# Build standalone HTML in template:
+npm run build:showcase
+npm run build:minimal
+
+# Test running the CLI locally into playground:
+npm run test:cli
+```
 # Link globally for local testing:
 npm link
 create-snapweld my-test-app
